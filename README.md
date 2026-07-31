@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This project focuses on predicting whether a breast tumor is **Benign** (non canerous) or **Malignant** (cancer) using Machine Learning classification techniques.
+This project focuses on predicting whether a breast tumor is **Benign** (non cancerous) or **Malignant** (cancer) using Machine Learning classification techniques.
 
 The project uses the **Breast Cancer Wisconsin (Diagnostic) Dataset** and compares two machine learning approaches:
 
